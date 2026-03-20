@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Quan</h1>
 <h3 align="center">A passionate student who want to work in DevOps field.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=quanchip&label=Profile%20views&color=0e75b6&style=flat" alt="quanchip" /> </p>
+<!-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=quanchip&label=Profile%20views&color=0e75b6&style=flat" alt="quanchip" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=quanchip" alt="quanchip" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=quanchip" alt="quanchip" /></a> </p> -->
 
 - 🌱 I’m currently learning **DevOps and AWS certificates**
 
