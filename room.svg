@@ -1,0 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220">
+<style>
+  text { font: 12px monospace; fill: #8e8; }
+  .cloud { animation: drift 12s linear infinite; }
+  .log { animation: scroll 10s linear infinite; }
+  @keyframes drift { from { transform: translateX(-50px) } to { transform: translateX(170px) } }
+  @keyframes scroll { from { transform: translateY(130px) } to { transform: translateY(-130px) } }
+</style>
+<rect width="540" height="220" fill="#1e2030"/>
+<svg x="30" y="40" width="170" height="120">
+  <rect width="170" height="120" fill="#9cc4e8"/>
+  <rect class="cloud" y="30" width="50" height="14" fill="#fff"/>
+</svg>
+<rect x="250" y="40" width="260" height="140" fill="#101c36"/>
+<clipPath id="tv"><rect x="250" y="40" width="260" height="140"/></clipPath>
+<g clip-path="url(#tv)"><g class="log"><text x="260" y="70">Add GitHub Actions workflow for </text><text x="260" y="90">Create room.mjs to generate SVG </text><text x="260" y="110">Add .gitignore</text><text x="260" y="130">Initial commit</text><text x="260" y="150">feat: create automated backup sc</text><text x="260" y="170">docs: add update guide and synch</text></g></g>
+</svg>
