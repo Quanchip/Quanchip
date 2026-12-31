@@ -1,3 +1,6 @@
+![my room](./room.svg)
+
+
 <h1 align="center">Hi 👋, I'm Quan</h1>
 <h3 align="center">A passionate student who want to work in DevOps field.</h3>
 
