@@ -1,5 +1,5 @@
 import { writeFileSync } from "node:fs";
-const USER = "your-username";
+const USER = "Quanchip";
 
 const get = async (url, headers = {}) => {
   const r = await fetch(url, { headers });
